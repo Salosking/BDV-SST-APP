@@ -4,7 +4,7 @@ App de seguridad y salud en el trabajo para iPhone y Android. Lee documentos vig
 
 ## Ponerla en GitHub
 1. Crea un repositorio nuevo.
-2. Elige "uploading an existing file" y arrastra **todo el contenido** de esta carpeta, con las subcarpetas `css`, `js` y `vendor`. `index.html` debe quedar en la raíz.
+2. Elige "uploading an existing file" y arrastra **todos los archivos** de esta carpeta. No hay subcarpetas.
 3. En Settings, Pages, elige "Deploy from a branch", rama `main`, carpeta `/ (root)`, y guarda.
 4. En unos minutos aparece ahí la dirección de la app.
 
